@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDI Matemática - Clase 27: Catálogo y resumen de proyectos de los estudiantes - ISFDyT 24</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            background-color: #fbfbfa;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            color: #37352f;
+        }
+        .banner {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            object-fit: cover;
+            max-height: 200px;
+        }
+        .content-card {
+            background-color: white;
+            border: 1px solid #e9e9e7;
+            border-radius: 12px;
+            padding: 2rem;
+        }
+        .status-badge-complete {
+            background-color: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+            padding: 0.25rem 0.65rem;
+            border-radius: 9999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 0.35rem 0.7rem;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.15s ease-in-out;
+        }
+        .link-geogebra {
+            background-color: #ecfdf5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
+        }
+        .link-geogebra:hover {
+            background-color: #d1fae5;
+            color: #065f46;
+        }
+        .link-vibe {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+        }
+        .link-vibe:hover {
+            background-color: #dbeafe;
+            color: #1e40af;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12 lg:p-16">
+    <div class="max-w-7xl mx-auto">
+        <!-- Navegación superior -->
+        <a href="index.html" class="text-emerald-700 hover:text-emerald-900 font-medium hover:underline mb-6 inline-flex items-center gap-2">
+            <i class="fa-solid fa-arrow-left"></i> Volver a la portada de EDI 2026
+        </a>
+        
+        <!-- Banner institucional -->
+        <img src="bannerEDI.png" alt="Banner EDI Matemática" class="banner">
+
+        <div class="content-card shadow-sm">
+            <!-- Encabezado de clase -->
+            <div class="text-xs text-emerald-800 font-bold uppercase tracking-wider mb-2">
+                Clase 27 • 26 de noviembre de 2026 • Modalidad presencial (ISFDyT N° 24)
+            </div>
+            <h1 class="text-2xl md:text-3xl lg:text-4xl font-bold text-emerald-800 mb-6 border-b pb-4">
+                Catálogo y resumen de proyectos individuales de los estudiantes (ABP 2026)
+            </h1>
+            
+            <div class="space-y-8 text-gray-700 leading-relaxed">
+
+                <!-- Presentación de la jornada -->
+                <div class="p-5 bg-gradient-to-r from-emerald-50 to-teal-50 rounded-xl border border-emerald-200 text-emerald-950 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-sm">
+                    <div class="flex items-start gap-4">
+                        <span class="text-3xl mt-0.5">📚</span>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-200/80 px-2 py-0.5 rounded">
+                                Catálogo final de producciones
+                            </span>
+                            <h2 class="font-bold text-emerald-950 text-lg md:text-xl mt-1">
+                                Proyectos individuales terminados de educación secundaria en matemática
+                            </h2>
+                            <p class="text-sm text-emerald-900 mt-1">
+                                Recopilación completa de las 10 propuestas diseñadas por los futuros docentes de 4.° año B. Cada proyecto articula un reto del mundo real, actividades dinámicas en GeoGebra, simuladores interactivos de <em>vibe coding</em> con accesibilidad DUA y secuencias de evaluación formativa.
+                            </p>
+                        </div>
+                    </div>
+                    <a href="repoapps_mate/index.html" target="_blank" class="shrink-0 px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold rounded-lg text-sm transition-colors shadow-sm flex items-center gap-2">
+                        <i class="fa-solid fa-layer-group"></i> Repomate (catálogo)
+                    </a>
+                </div>
+
+                <!-- Métricas generales -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="p-4 bg-gray-50 border border-gray-200 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-emerald-700">10</div>
+                        <div class="text-xs text-gray-600 font-medium">Proyectos compilados</div>
+                    </div>
+                    <div class="p-4 bg-gray-50 border border-gray-200 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-blue-700">100%</div>
+                        <div class="text-xs text-gray-600 font-medium">Apps interactivas</div>
+                    </div>
+                    <div class="p-4 bg-gray-50 border border-gray-200 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-teal-700">100%</div>
+                        <div class="text-xs text-gray-600 font-medium">Libros de GeoGebra</div>
+                    </div>
+                    <div class="p-4 bg-gray-50 border border-gray-200 rounded-lg text-center">
+                        <div class="text-2xl font-bold text-purple-700">1.° a 5.°</div>
+                        <div class="text-xs text-gray-600 font-medium">Años de secundaria</div>
+                    </div>
+                </div>
+
+                <!-- SECCIÓN 1: TABLA GENERAL DE SÍNTESIS -->
+                <section class="space-y-4 pt-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b pb-2">
+                        <h2 class="text-xl md:text-2xl font-bold text-gray-800 flex items-center gap-2">
+                            <i class="fa-solid fa-table-list text-emerald-600"></i>
+                            Tabla de resumen de proyectos
+                        </h2>
+                        <span class="text-xs text-gray-500 font-medium">
+                            Vista general de consulta rápida
+                        </span>
+                    </div>
+
+                    <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+                        <table class="text-left text-sm text-gray-700 bg-white min-w-full">
+                            <thead class="bg-emerald-800 text-white text-xs uppercase tracking-wider">
+                                <tr>
+                                    <th class="p-3 text-center w-12">N°</th>
+                                    <th class="p-3">Estudiante</th>
+                                    <th class="p-3">Título del proyecto</th>
+                                    <th class="p-3 text-center">Destinatarios</th>
+                                    <th class="p-3">Eje temático</th>
+                                    <th class="p-3">Contenido matemático</th>
+                                    <th class="p-3 text-center">GeoGebra</th>
+                                    <th class="p-3 text-center">App Repomate</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <!-- 1. Alicia Astigarraga -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">1</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Alicia Beatriz Astigarraga</td>
+                                    <td class="p-3 text-emerald-950 font-medium">El desafío de los envases</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">1.er año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Enfoque STEAM / Compromiso socioambiental y producción</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Geometría del espacio, cuerpos geométricos (cilindros y prismas), magnitudes, cálculo de área lateral, área total, volumen y proporcionalidad.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/gpztzk4c" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/alicia.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-cube"></i> Envases</a>
+                                    </td>
+                                </tr>
+                                <!-- 2. Marisa Sierra -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">2</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Marisa Sierra</td>
+                                    <td class="p-3 text-emerald-950 font-medium">Misión Batería: ¡Que no se apague!</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">2.° año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Proyecto gamificado / Vibe coding</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Estadística descriptiva (media, mediana, moda y rango).</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/vdcuvqzw" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <div class="flex flex-col gap-1 items-center">
+                                            <a href="https://profesilvina.github.io/repomate/marisa.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-battery-half"></i> Simulador</a>
+                                            <a href="https://profesilvina.github.io/repomate/marisa_afiche.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-bullhorn"></i> Afiches</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- 3. Fabricio Rebolledo -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">3</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Fabricio Rebolledo</td>
+                                    <td class="p-3 text-emerald-950 font-medium">El tiro perfecto: cuando la matemática entra a la cancha</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">3.er año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Enfoque STEAM</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Función cuadrática, modelización parabólica y análisis de parámetros (vértice, eje de simetría, raíces).</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/jupjzkwq" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/fabricio.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-basketball"></i> Tiro perfecto</a>
+                                    </td>
+                                </tr>
+                                <!-- 4. Verónica Oliva -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">4</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Verónica Oliva</td>
+                                    <td class="p-3 text-emerald-950 font-medium">Diseño e instalación de un nuevo gallinero escolar</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">1.er año secundaria agraria</td>
+                                    <td class="p-3 text-xs text-gray-700">Enfoque STEAM / Compromiso socioambiental y producción</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Geometría plana, magnitudes, perímetro, área, independencia entre superficie y contorno, y ecuaciones sencillas.</td>
+                                    <td class="p-3 text-center whitespace-nowrap text-xs text-gray-500">
+                                        <span class="text-emerald-700 font-semibold"><i class="fa-solid fa-check"></i> En secuencia</span>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <div class="flex flex-col gap-1 items-center">
+                                            <a href="https://profesilvina.github.io/repomate/veronica.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-wheat-awn"></i> Gallinero DUA</a>
+                                            <a href="https://profesilvina.github.io/repomate/gallinero_escape.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-key"></i> Escape room</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- 5. Vanina Malatesta -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">5</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Vanina Julia Malatesta</td>
+                                    <td class="p-3 text-emerald-950 font-medium">ESTUDIO INFINITA — Ingenieros e ingenieras geométricas del arte abstracto</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">4.° año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Proyecto gamificado / Enfoque STEAM</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Proporcionalidad, razón áurea, transformaciones geométricas en el plano (reflexión, rotación, traslación, homotecia), área y perímetro.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/pepxe6hk" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/vanina.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-palette"></i> Estudio InfinitA</a>
+                                    </td>
+                                </tr>
+                                <!-- 6. Jazmín Carrizo -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">6</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Jazmín Carrizo</td>
+                                    <td class="p-3 text-emerald-950 font-medium">El desafío del delivery</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">3.er año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Proyecto gamificado / Vibe coding</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Sistemas de coordenadas cartesianas, teorema de Pitágoras, funciones lineales, intersección de rectas y optimización de costos y distancias.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/nsqbfgtq" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/jazmin.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-truck"></i> Delivery</a>
+                                    </td>
+                                </tr>
+                                <!-- 7. Nicolás Gomez -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">7</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Nicolás Gomez</td>
+                                    <td class="p-3 text-emerald-950 font-medium">El colapso del sistema sanitario</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">5.° año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Enfoque STEAM / Vibe coding</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Funciones exponenciales y logarítmicas, tasa de crecimiento y duplicación, asíntotas y ecuaciones logarítmicas.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/dmzvs97t" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/nicolas.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-virus"></i> Brote epidémico</a>
+                                    </td>
+                                </tr>
+                                <!-- 8. Cintia Marcaccio -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">8</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Cintia Marcaccio</td>
+                                    <td class="p-3 text-emerald-950 font-medium">¿Alcanza para todos? Una merienda con fracciones</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">1.er año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Proyecto gamificado / Vibe coding</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Fracciones como parte-todo, reparto equitativo, fracciones equivalentes, comparación y orden, operaciones y proporcionalidad directa.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/xbcmpebx" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/cintia.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-mug-hot"></i> Merienda</a>
+                                    </td>
+                                </tr>
+                                <!-- 9. Karen Salinas -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">9</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Karen Salinas</td>
+                                    <td class="p-3 text-emerald-950 font-medium">Misión Energía: Código Verde</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">3.er año secundaria</td>
+                                    <td class="p-3 text-xs text-gray-700">Proyecto gamificado / Compromiso socioambiental</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Funciones lineales y afines, lectura e interpretación de gráficos, unidades de medida (kWh), proporcionalidad y porcentajes.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/classroom/zmek6abx" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Classroom</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://profesilvina.github.io/repomate/karen.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-bolt"></i> Energía verde</a>
+                                    </td>
+                                </tr>
+                                <!-- 10. Ángel Viegas -->
+                                <tr class="hover:bg-emerald-50/40 transition-colors">
+                                    <td class="p-3 text-center font-bold text-gray-500">10</td>
+                                    <td class="p-3 font-semibold text-gray-900 whitespace-nowrap">Ángel Viegas</td>
+                                    <td class="p-3 text-emerald-950 font-medium">La geometría de las colmenas y el espacio</td>
+                                    <td class="p-3 text-center text-xs font-semibold text-gray-600 whitespace-nowrap">2.° año agraria</td>
+                                    <td class="p-3 text-xs text-gray-700">Enfoque STEAM / Compromiso socioambiental</td>
+                                    <td class="p-3 text-xs text-gray-700 min-w-[200px]">Polígonos regulares, teselaciones, optimización de áreas frente al perímetro (conjetura del panal), geometría fractal y cálculo de caudales para riego por goteo.</td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <a href="https://www.geogebra.org/m/bb8jkzjm" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro</a>
+                                    </td>
+                                    <td class="p-3 text-center whitespace-nowrap">
+                                        <div class="flex flex-col gap-1 items-center">
+                                            <a href="https://profesilvina.github.io/repomate/viegas.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-puzzle-piece"></i> Pioneras</a>
+                                            <a href="https://profesilvina.github.io/repomate/geoagrolab.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-wheat-awn"></i> GeoAgro-Lab</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- SECCIÓN 2: FICHAS PEDAGÓGICAS DETALLADAS -->
+                <section class="space-y-6 pt-6">
+                    <div class="border-b pb-2">
+                        <h2 class="text-xl md:text-2xl font-bold text-gray-800 flex items-center gap-2">
+                            <i class="fa-solid fa-address-card text-emerald-600"></i>
+                            Fichas descriptivas de los proyectos
+                        </h2>
+                        <p class="text-sm text-gray-600 mt-1">
+                            Detalle didáctico, marco temático y accesos a recursos de cada estudiante.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <!-- Ficha 1 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 1</span>
+                                    <span class="text-xs font-semibold text-gray-500">1.er año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">El desafío de los envases</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Alicia Beatriz Astigarraga</div>
+                                <div class="text-xs font-semibold text-emerald-900 bg-emerald-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Enfoque STEAM / Compromiso socioambiental y producción
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Geometría del espacio, cuerpos geométricos (cilindros y prismas), magnitudes, cálculo de área lateral, área total, volumen y proporcionalidad.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    El proyecto propone diseñar recipientes a partir de material reciclable analizando la relación entre volumen y superficie para optimizar material. Articula la problemática socio-comunitaria del diseño de envases con la exploración de modelos geométricos y optimización de materiales.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/gpztzk4c" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/alicia.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-cube"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 2 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 2</span>
+                                    <span class="text-xs font-semibold text-gray-500">2.° año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Misión Batería: ¡Que no se apague!</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Marisa Sierra</div>
+                                <div class="text-xs font-semibold text-purple-900 bg-purple-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Proyecto gamificado / Vibe coding
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Estadística descriptiva (media, mediana, moda y rango).
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    A partir de una problemática cotidiana para los adolescentes —el consumo de batería de sus teléfonos móviles—, los estudiantes investigan y recolectan datos reales sobre el uso de sus dispositivos. La propuesta integra exploración en GeoGebra, una dinámica lúdica narrada en 5 misiones y simuladores interactivos desarrollados con vibe coding, culminando en la producción y difusión pública de afiches informativos con recomendaciones de optimización energética.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/vdcuvqzw" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/marisa.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-battery-half"></i> Simulador</a>
+                                <a href="https://profesilvina.github.io/repomate/marisa_afiche.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-bullhorn"></i> Afiches</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 3 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 3</span>
+                                    <span class="text-xs font-semibold text-gray-500">3.er año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">El tiro perfecto: cuando la matemática entra a la cancha</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autor: Fabricio Rebolledo</div>
+                                <div class="text-xs font-semibold text-blue-900 bg-blue-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Enfoque STEAM
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Función cuadrática, modelización parabólica y análisis de parámetros (vértice, eje de simetría, raíces).
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Basado en la matemática y física detrás de un lanzamiento de básquetbol, el proyecto invita a formular e investigar hipótesis sobre las trayectorias necesarias para encestar. Los estudiantes exploran dinámicamente los parámetros de la parábola mediante GeoGebra y experimentan con distintas condiciones físicas en un simulador web interactivo creado con vibe coding.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/jupjzkwq" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/fabricio.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-basketball"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 4 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 4</span>
+                                    <span class="text-xs font-semibold text-gray-500">1.er año de secundaria agraria (E.E.S.A. N° 1)</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Diseño e instalación de un nuevo gallinero escolar</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Verónica Oliva</div>
+                                <div class="text-xs font-semibold text-emerald-900 bg-emerald-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Enfoque STEAM / Compromiso socioambiental y producción
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Geometría plana, magnitudes, perímetro, área, independencia entre superficie y contorno, y ecuaciones sencillas.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Ante la necesidad real de reconstruir el módulo avícola de la institución, los estudiantes articulan la matemática con el bienestar animal y los entornos productivos. A través del diseño de planos con figuras compuestas, construcciones dinámicas en GeoGebra, un simulador de dimensiones en vibe coding y el escape room "El gallinero geométrico", el proyecto concluye con la presentación de la propuesta constructiva en la muestra anual institucional.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://profesilvina.github.io/repomate/veronica.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-wheat-awn"></i> Gallinero DUA</a>
+                                <a href="https://profesilvina.github.io/repomate/gallinero_escape.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-key"></i> Escape room</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 5 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 5</span>
+                                    <span class="text-xs font-semibold text-gray-500">4.° año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">ESTUDIO INFINITA — Ingenieros e ingenieras geométricas del arte abstracto</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Vanina Julia Malatesta</div>
+                                <div class="text-xs font-semibold text-purple-900 bg-purple-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Proyecto gamificado / Enfoque STEAM
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Proporcionalidad, razón áurea, transformaciones geométricas en el plano (reflexión, rotación, traslación, homotecia), área y perímetro.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Constituidos como "estudios de arte generativo", los equipos asumen el reto narrativo de reconstruir una obra perdida del archivo Estudio InfinitA. La secuencia combina la modelización de la proporción áurea en GeoGebra, la programación algorítmica de grillas visuales mediante vibe coding y la resolución del escape room "El cubista" con 6 variantes de código. Finaliza con la creación de una obra propia y su exposición en "Mondrian: Muestra InfinitA" ante la comunidad educativa.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/pepxe6hk" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/vanina.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-palette"></i> Estudio InfinitA</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 6 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 6</span>
+                                    <span class="text-xs font-semibold text-gray-500">3.er año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">El desafío del delivery</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Jazmín Carrizo</div>
+                                <div class="text-xs font-semibold text-purple-900 bg-purple-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Proyecto gamificado / Vibe coding
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Sistemas de coordenadas cartesianas, teorema de Pitágoras, funciones lineales, intersección de rectas y optimización de costos y distancias.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Situado en la logística urbana de repartos en Quilmes, el proyecto propone optimizar entregas mediante coordenadas, cálculo de distancias reales frente a euclidianas y comparación de costos entre moto y bicicleta eléctrica. Los alumnos recolectan datos en un simulador visual sin fórmulas explícitas, modelan las funciones de costo en GeoGebra y participan en un juego de roles por rondas con eventos imprevistos.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/nsqbfgtq" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/jazmin.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-truck"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 7 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 7</span>
+                                    <span class="text-xs font-semibold text-gray-500">5.° año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">El colapso del sistema sanitario</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autor: Nicolás Gomez</div>
+                                <div class="text-xs font-semibold text-blue-900 bg-blue-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Enfoque STEAM / Vibe coding
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Funciones exponenciales y logarítmicas, tasa de crecimiento y duplicación, asíntotas y ecuaciones logarítmicas.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Frente a una alerta epidemiológica municipal, los estudiantes asumen el rol de asesores técnicos para determinar cuándo colapsará la capacidad hospitalaria. Utilizan tablas comparativas, construcciones en GeoGebra, un simulador en vibe coding para evaluar escenarios de intervención y ecuaciones logarítmicas para calcular el día exacto del colapso, elaborando un informe técnico final para la secretaría de salud.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/dmzvs97t" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/nicolas.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-virus"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 8 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 8</span>
+                                    <span class="text-xs font-semibold text-gray-500">1.er año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">¿Alcanza para todos? Una merienda con fracciones</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Cintia Marcaccio</div>
+                                <div class="text-xs font-semibold text-purple-900 bg-purple-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Proyecto gamificado / Vibe coding
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Fracciones como parte-todo, reparto equitativo, fracciones equivalentes, comparación y orden, operaciones y proporcionalidad directa.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Para organizar una merienda escolar justa y sin desperdicios, los alumnos trabajan en comisiones (bebidas, frutas, tortas, galletitas) calculando porciones y presupuestos. Exploran la equivalencia y el reparto mediante actividades en GeoGebra, experimentan en tiempo real con el simulador interactivo "La merienda cambia" y resuelven desafíos lúdicos en "GeoFracciones".
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/xbcmpebx" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/cintia.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-mug-hot"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 9 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 9</span>
+                                    <span class="text-xs font-semibold text-gray-500">3.er año de educación secundaria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Misión Energía: Código Verde</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autora: Karen Salinas</div>
+                                <div class="text-xs font-semibold text-emerald-900 bg-emerald-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Proyecto gamificado / Compromiso socioambiental
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Funciones lineales y afines, lectura e interpretación de gráficos, unidades de medida (kWh), proporcionalidad y porcentajes.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Con el reto de reducir el consumo eléctrico de la escuela, los estudiantes relevan artefactos y miden consumos. La propuesta se articula en 4 misiones interdisciplinares mediante un escape room en Genially, una lección en GeoGebra Classroom y un simulador de consumo eléctrico escolar en vibe coding, finalizando con el diseño e implementación de una campaña escolar de uso responsable.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/classroom/zmek6abx" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Classroom GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/karen.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-bolt"></i> App en Repomate</a>
+                            </div>
+                        </div>
+
+                        <!-- Ficha 10 -->
+                        <div class="bg-white border border-gray-200 rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">Proyecto 10</span>
+                                    <span class="text-xs font-semibold text-gray-500">2.° año de educación secundaria agraria</span>
+                                </div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">La geometría de las colmenas y el espacio</h3>
+                                <div class="text-sm font-medium text-emerald-800 mb-3"><i class="fa-solid fa-user-graduate mr-1.5"></i>Autor: Ángel Viegas</div>
+                                <div class="text-xs font-semibold text-teal-900 bg-teal-100/60 px-2 py-1 rounded mb-3 inline-block">
+                                    Eje: Enfoque STEAM / Compromiso socioambiental
+                                </div>
+                                <div class="text-xs text-gray-600 mb-3">
+                                    <strong>Contenido matemático:</strong> Polígonos regulares, teselaciones, optimización de áreas frente al perímetro (conjetura del panal), geometría fractal y cálculo de caudales para riego por goteo.
+                                </div>
+                                <p class="text-xs text-gray-700 leading-relaxed mb-4">
+                                    Investigando la eficiencia geométrica de las abejas y las contribuciones de científicas pioneras, los estudiantes rediseñan los bancales y el sistema de riego por goteo de la huerta escolar. Combina trazados físicos en el terreno con estacas, exploración en GeoGebra, el escape room "Pioneras de la geometría" y la simulación del ahorro hídrico en "GeoAgro-Lab".
+                                </p>
+                            </div>
+                            <div class="pt-3 border-t flex flex-wrap gap-2">
+                                <a href="https://www.geogebra.org/m/bb8jkzjm" target="_blank" rel="noopener noreferrer" class="link-btn link-geogebra"><i class="fa-solid fa-shapes"></i> Libro de GeoGebra</a>
+                                <a href="https://profesilvina.github.io/repomate/viegas.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-puzzle-piece"></i> Pioneras</a>
+                                <a href="https://profesilvina.github.io/repomate/geoagrolab.html" target="_blank" rel="noopener noreferrer" class="link-btn link-vibe"><i class="fa-solid fa-wheat-awn"></i> GeoAgro-Lab</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Pie de página institucional -->
+        <div class="mt-8 text-center text-xs text-gray-500">
+            ISFDyT N° 24 (Bernal) • Profesorado de Educación Secundaria en Matemática • EDI: Matemática y el trabajo por proyectos (4.° Año B) • Prof. Silvina Elena Busto
+        </div>
+    </div>
+</body>
+</html>
